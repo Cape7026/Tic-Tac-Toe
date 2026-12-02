@@ -1,28 +1,31 @@
 {
-    "version": "2.0.0",
-    "configurations": [
-
-        {
-            "name": "Tic Tac Toe", //Change name
-            "type": "cppdbg",
-            "request": "launch",
-            "program": "${workspaceFolder}/bin/Tic Tac Toe.exe", //Change name
-            "args": [],
-            "stopAtEntry": false,
-            "cwd": "${workspaceFolder}",
-            "environment": [],
-            "externalConsole": false,
-            "MIMode": "gdb",
-            "miDebuggerPath": "C:/Program Files/Cpp Compilers/Mingw64/bin/gdb.exe",
-            
-            "setupCommands": [
-                {
-                    "description": "Enable pretty-printing",
-                    "text": "-enable-pretty-printing",
-                    "ignoreFailures": true
-                }
-            ],
-            "preLaunchTask": "Tic Tac Toe" //Change name
-        }
-    ]
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "Tic Tac Toe",
+			"type": "cppdbg",
+			"request": "launch",
+			"program": "${workspaceFolder}/bin/Tic Tac Toe.exe",
+			"args": [],
+			"stopAtEntry": false,
+			"cwd": "${workspaceFolder}",
+			"environment": [
+				{
+					"name": "PATH",
+					"value": "C:\\Program Files\\Cpp Compilers\\Mingw64-14.2.0\\bin;C:\\Program Files\\Cpp Libraries\\SFML-3.0.2\\bin;${env:PATH}"
+				}
+			],
+			"externalConsole": false,
+			"MIMode": "gdb",
+			"miDebuggerPath": "C:/Program Files/Cpp Compilers/Mingw64-14.2.0/bin/gdb.exe",
+			"setupCommands": [
+				{
+					"description": "Enable pretty-printing",
+					"text": "-enable-pretty-printing",
+					"ignoreFailures": true
+				}
+			],
+			"preLaunchTask": "Tic Tac Toe"
+		}
+	]
 }
