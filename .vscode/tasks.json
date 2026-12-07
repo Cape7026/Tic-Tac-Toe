@@ -1,39 +1,43 @@
 {
-    "version": "2.0.0",
-    "tasks": [
-        {
-            "label": "Tic Tac Toe", //Change name
-            "type": "shell",
-            "command": "g++",
-            "args": [
-                "-std=c++23",
-                
-                "Board.cpp",
-                "CheckState.cpp",
-                "Game.cpp",
-                "Handle.cpp",
-                "Main.cpp",
-                "Shapes.cpp",
-                "Window.cpp", // Cpp files here
-                
-                "-IC:/Program Files/Cpp Libraries/SFML-3.0.2/include",
-                "-LC:/Program Files/Cpp Libraries/SFML-3.0.2/lib",
-                "-mwindows",
-                "-o",
-                "bin/Tic Tac Toe.exe",
-                "-lsfml-graphics",
-                "-lsfml-window",
-                "-lsfml-system",
-                "-lsfml-audio",
-                
-            ],
-            "group": {
-                "kind": "build",
-                "isDefault": true
-            },
-            "problemMatcher": [
-                "$gcc"
-            ]
-        }
-    ]
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Tic Tac Toe",
+			"type": "shell",
+			"command": "C:/Program Files/Cpp Compilers/Mingw64-14.2.0/bin/g++.exe",
+			"args": [
+				"-g",
+				"-std=c++23",
+				"Board.cpp",
+				"CheckState.cpp",
+				"Game.cpp",
+				"Handle.cpp",
+				"Main.cpp",
+				"Shapes.cpp",
+				"Window.cpp",
+				"-IC:/Program Files/Cpp Libraries/SFML-3.0.2/include",
+				"-LC:/Program Files/Cpp Libraries/SFML-3.0.2/lib",
+				"-mwindows",
+				"-o",
+				"bin/Tic Tac Toe.exe",
+				"-lsfml-graphics",
+				"-lsfml-window",
+				"-lsfml-system",
+				"-lsfml-audio"
+			],
+			"options": {
+				"cwd": "${workspaceFolder}",
+				"env": {
+					"PATH": "C:\\Program Files\\Cpp Compilers\\Mingw64-14.2.0\\bin;C:\\Program Files\\Cpp Libraries\\SFML-3.0.2\\bin;${env:PATH}"
+				}
+			},
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"problemMatcher": [
+				"$gcc"
+			]
+		}
+	]
 }
