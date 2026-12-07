@@ -5,7 +5,7 @@ enum class gameScenes
     mainMenue,
     chooseDifficulty,
     gamePlaying,
-    settigs,
+    settings,
 };
 
 void runGame();

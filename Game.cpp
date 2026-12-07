@@ -3,6 +3,7 @@
 #include "headers/Shapes.hpp"
 #include "headers/Game.hpp"
 #include "headers/Board.hpp"
+#include "headers/Home.hpp"
 
 std::vector<O> o;
 std::vector<X> x;
